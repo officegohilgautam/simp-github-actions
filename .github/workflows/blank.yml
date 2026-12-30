@@ -1,0 +1,11 @@
+name: Basi ci
+
+on: workflow_dispatch
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: "code done"
+        run: echo "ok done"
