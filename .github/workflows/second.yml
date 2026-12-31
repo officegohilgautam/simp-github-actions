@@ -1,0 +1,10 @@
+name: second workflows
+
+on: push
+
+jobs: 
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: second yml file nu jobs
+        run: echo "second yml file nu jobs"
