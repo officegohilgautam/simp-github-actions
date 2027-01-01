@@ -1,0 +1,12 @@
+name: tree
+
+on: 
+  push:
+  workflow_dispatch:
+
+jobs:
+  tree:
+    runs-on: ubuntu-latest
+    steps:
+      - name: tree
+        run: echo "tre is run"
